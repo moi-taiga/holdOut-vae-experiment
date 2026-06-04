@@ -112,6 +112,7 @@ classifier: KNN
 color_lookup:
   B: [1.0, 0.0, 0.0]     # Red (RGB values 0-1)
   b_cell: [0.5, 0.0, 0.0]    # Dark Red
+  B-cell: [0.3, 0.0, 0.0]    # Darker Red (B lineage)
   CD4-T: [0.0, 1.0, 0.0]  # Green
   CD4-T2: [0.0, 0.5, 0.0] # Dark Green
   CD8-T: [0.0, 0.0, 1.0]  # Blue
